@@ -1,0 +1,25 @@
+header{
+    text-align: center;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.card{
+    border: 2px solid black;
+    padding: 20px;
+    background-color: coral;
+}
+
+.card2{
+    border: 2px solid black;
+    padding: 20px;
+    background-color: coral;
+}
+
+.card3{
+    border: 2px solid black;
+    padding: 20px;
+    background-color: coral;
+}

@@ -1,0 +1,23 @@
+header{
+    background-color: antiquewhite;
+}
+
+nav{
+    text-align: center;
+}
+
+main{
+    margin: 20px;
+}
+
+section{
+    border: 5px solid black;
+}
+
+aside{
+    color: rgb(77, 92, 179);
+}
+
+footer{
+    font-size: small;
+}

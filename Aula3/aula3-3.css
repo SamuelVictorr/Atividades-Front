@@ -1,0 +1,26 @@
+header{
+    background-color: rgb(148, 121, 85);
+    text-align: center;
+    padding: 20px;
+}
+nav{
+    background-color: rgb(122, 99, 69);
+    padding: 10px;
+}
+main{
+    margin: 20px;
+}
+section{
+    margin-bottom: 10px;
+    border: 2px solid rgb(148, 121, 85);
+    padding: 10px;
+}
+aside{
+    background-color: rgb(107, 87, 61);
+    padding: 10px;
+}
+footer{
+    text-align: center;
+    background-color: rgb(200, 121, 3);
+    padding: 10px;
+}

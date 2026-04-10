@@ -1,0 +1,27 @@
+#container{
+    display: flex;
+    gap: 30px;
+    text-align: justify;
+}
+
+.card{
+    padding: 20px;
+    border: 2px solid red;
+    text-justify: auto;
+}
+
+.card2{
+    padding: 20px;
+    border: 2px solid red;
+    text-justify: auto;
+}
+
+.card3{
+    padding: 20px;
+    border: 2px solid red;
+    text-justify: auto;
+}
+
+header{
+    text-align: center;
+}

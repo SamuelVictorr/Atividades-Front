@@ -1,0 +1,20 @@
+header{
+    text-align: center;
+}
+
+#card{
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    border: 2px solid black;
+    padding: 20px;
+}
+
+#texto{
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.textoPerguntas{
+    text-align: center;
+}

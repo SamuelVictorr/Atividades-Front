@@ -1,0 +1,13 @@
+.caixaA{
+    background-color: cornflowerblue;
+    padding: 40px;
+    margin: 20px;
+    border: 5px solid rgb(157, 26, 135);
+}
+
+.caixaB{
+    background-color: cornflowerblue;
+    padding: 20px;
+    margin: 40px;
+    border: 5px solid rgb(157, 26, 135);
+}

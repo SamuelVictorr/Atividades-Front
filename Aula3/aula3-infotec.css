@@ -1,0 +1,12 @@
+body{
+    background-color: rgb(143, 151, 233);
+}
+header{
+    text-align: center;
+}
+section{
+    background-color: rgb(180, 185, 240);
+    padding: 20px;
+    border: 2px solid;
+    margin: 30px;
+}

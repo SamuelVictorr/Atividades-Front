@@ -1,0 +1,16 @@
+● O que faz o Flexbox?
+
+Resposta: É um modelo de layout do CSS flexível e que permite
+o usuário organizar os elementos em linhas ou colunas.
+
+● Diferença entre justify-content e align-items?
+
+Resposta: justify-content alinha itens no eixo principal 
+(horizontal por padrão), enquanto align-items alinha no 
+eixo cruzado (vertical por padrão). 
+
+● O que é um evento?
+
+Resposta: É um acontecimento planejado ocorrido por alguma
+coisa ou condição, no caso do JS, é um "gatilho" para algo 
+acontecer.
